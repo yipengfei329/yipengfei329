@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Pengfei Yi
 
-<!--
-**yipengfei329/yipengfei329** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+10 years at Alibaba, with the past 3 years focused on AI Agents across cloud and enterprise environments. Now building open-source, self-hostable AI agent software.
 
-Here are some ideas to get you started:
+### What I'm Building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Hermesh](https://hermesh.io)** ([GitHub](https://github.com/hermeshai/hermesh)) — An open-source, end-to-end encrypted personal AI assistant (**Her**) and agent mesh that runs on your own computers, orchestrating Claude Code, Codex, and other coding agents across macOS, Windows, Linux, and iPhone.
+- **[MovieClaw](https://movieclaw.io)** ([GitHub](https://github.com/movieclaw/MovieClaw)) — A next-gen, self-hosted AI media server in a single container, replacing the traditional media stack with a web app, native apps for phone, TV, and Mac, and a built-in AI agent (plus CLI and MCP) for library management, subscriptions, and subtitles.
+
+### Connect
+
+- X: [@yipengfei329](https://x.com/yipengfei329)
+- Website: [hermesh.io](https://hermesh.io)
